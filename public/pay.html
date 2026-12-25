@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>扫码付款 · 中文技能铺</title>
+<style>
+  :root{
+    --bg:#f5f6f8; --card:#ffffff; --ink:#1c2333; --sub:#667085; --line:#e6e8ee;
+    --brand:#1a6dff; --price:#d92d20; --ok:#079455; --warn:#b54708; --soft:#eef3ff;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;line-height:1.6}
+  .top{background:linear-gradient(135deg,#0b2a6b 0%,#1a6dff 100%);color:#fff;padding:16px 20px}
+  .top .wrap{max-width:860px;margin:0 auto;display:flex;align-items:center;gap:12px;font-size:16px;font-weight:600}
+  .top a{color:#cfe1ff;font-weight:400;font-size:14px;text-decoration:none}
+  .main{max-width:860px;margin:0 auto;padding:20px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;margin-bottom:16px}
+  .sk{display:flex;justify-content:space-between;gap:14px;align-items:flex-start;flex-wrap:wrap}
+  .sk h1{margin:0;font-size:22px}
+  .sk .cat{display:inline-block;font-size:12px;color:#1a56db;background:var(--soft);padding:2px 9px;border-radius:999px;vertical-align:middle;margin-left:8px}
+  .sk .price{color:var(--price);font-weight:700;font-size:26px;white-space:nowrap}
+  .sk .price small{font-size:14px;font-weight:500;margin-right:2px}
+  label{display:block;font-size:14px;color:var(--sub);margin:16px 0 6px}
+  textarea{width:100%;min-height:150px;border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:15px;font-family:inherit;line-height:1.6;resize:vertical;outline:none;background:#fcfcfd}
+  textarea:focus{border-color:#9db9ff;box-shadow:0 0 0 3px rgba(26,109,255,.12);background:#fff}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:12px;background:var(--brand);color:#fff;font-size:16px;font-weight:600;padding:12px 22px;cursor:pointer;min-height:46px}
+  .btn:hover{filter:brightness(1.05)}
+  .btn[disabled]{opacity:.55;cursor:not-allowed}
+  .btn.ghost{background:#fff;color:var(--brand);border:1px solid #b9ccff}
+  .btn.block{width:100%;margin-top:16px}
+  .err{background:#fef3f2;border:1px solid #fecdca;color:#b42318;border-radius:10px;padding:10px 14px;font-size:14px;margin-top:12px;display:none;white-space:pre-wrap}
+  .pay{display:none}
+  .pay .box{display:flex;gap:26px;flex-wrap:wrap;align-items:center}
+  .qrwrap{width:230px;height:230px;border:1px solid var(--line);border-radius:14px;padding:10px;background:#fff;display:flex;align-items:center;justify-content:center;flex:none}
+  .qrwrap img{width:100%;height:100%;display:block}
+  .pinfo{flex:1;min-width:220px}
+  .pinfo .amt{font-size:28px;font-weight:700;color:var(--price)}
+  .pinfo .amt small{font-size:15px;font-weight:500}
+  .pinfo .tip{font-size:15px;font-weight:600;margin-bottom:6px}
+  .pinfo ul{margin:8px 0 0;padding-left:18px;color:var(--sub);font-size:14px}
+  .status{margin-top:16px;background:#f0f7ff;border:1px solid #d5e4ff;border-radius:10px;padding:10px 14px;font-size:14px;color:#1849a9;display:flex;align-items:center;gap:8px}
+  .spinner{width:14px;height:14px;border:2px solid #b2ccff;border-top-color:#1a6dff;border-radius:50%;animation:spin 1s linear infinite;flex:none}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  .done{display:none}
+  .done .okbar{display:flex;align-items:center;gap:8px;color:var(--ok);font-weight:700;font-size:17px;margin-bottom:10px}
+  pre.result{white-space:pre-wrap;word-break:break-word;background:#fbfcfe;border:1px solid var(--line);border-radius:12px;padding:16px;font-size:14.5px;font-family:inherit;line-height:1.75;margin:0;max-height:70vh;overflow:auto}
+  .actions{display:flex;gap:10px;margin-top:12px;flex-wrap:wrap}
+  .foot{color:var(--sub);font-size:12px;padding:0 4px 30px}
+  @media (max-width:560px){.qrwrap{width:190px;height:190px}.box{gap:16px}}
+</style>
+</head>
+<body>
+  <div class="top"><div class="wrap"><a href="/">← 全部技能</a><span>中文技能铺 · 扫码付</span></div></div>
+  <div class="main">
+    <div class="card" id="card">
+      <div class="sk">
+        <h1 id="name">加载中…<span class="cat" id="cat" style="display:none"></span></h1>
+        <div class="price" id="price"></div>
+      </div>
+      <div id="formArea">
+        <label for="input">写下你的需求（越具体，成品越贴合）</label>
+        <textarea id="input" maxlength="4000" placeholder="例如：把这篇文章改成小红书风格，保留核心观点，控制在 600 字以内…"></textarea>
+        <button class="btn block" id="go">生成付款二维码</button>
+        <div class="err" id="err"></div>
+      </div>
+
+      <div class="pay" id="payArea">
+        <div class="box">
+          <div class="qrwrap"><img id="qr" alt="支付宝付款二维码"></div>
+          <div class="pinfo">
+            <div class="tip">请用支付宝「扫一扫」付款</div>
+            <div class="amt"><small>¥</small><span id="amt">0.00</span></div>
+            <ul>
+              <li>二维码 15 分钟内有效，过期可重新生成</li>
+              <li>付款成功后，本页会自动显示成品，请不要关闭</li>
+              <li>付款时请核对金额与商品名，收款方为技能铺主体</li>
+            </ul>
+            <div style="margin-top:10px;font-size:13px"><a id="payLink" href="#" target="_blank" rel="noopener" style="color:#1a6dff;text-decoration:none">手机打不开二维码？点这里在支付宝中打开付款页 →</a></div>
+          </div>
+        </div>
+        <div class="status" id="status"><span class="spinner"></span><span id="statusText">等待付款…</span></div>
+      </div>
+
+      <div class="done" id="doneArea">
+        <div class="okbar"><span>✓</span><span>已到账，成品如下</span></div>
+        <pre class="result" id="result"></pre>
+        <div class="actions">
+          <button class="btn ghost" id="copyBtn">复制成品</button>
+          <a class="btn ghost" href="/" style="text-decoration:none">再做一个</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot">虚拟数字服务，付款后即时生成。如遇扣款成功但长时间未出成品，请保留支付宝交易号联系客服处理。</div>
+  </div>
+<script>
+(function(){
+  const slug = decodeURIComponent((location.pathname.split('/pay/')[1] || '').split('?')[0]);
+  const $ = (id) => document.getElementById(id);
+  let skill = null, orderId = null, pollTimer = null, tickTimer = null, expireAt = 0, state = 'form';
+
+  function showErr(msg){ const e = $('err'); e.textContent = msg; e.style.display = 'block'; }
+
+  fetch('/api/skills').then(r => r.json()).then(list => {
+    skill = list.find(s => s.slug === slug);
+    if (!skill) { $('name').textContent = '没有找到这个技能'; $('go').disabled = true; return; }
+    document.title = skill.name + ' · 扫码付';
+    $('name').firstChild.textContent = skill.name;
+    $('cat').textContent = skill.category || '其他'; $('cat').style.display = 'inline-block';
+    $('price').innerHTML = '<small>¥</small>' + Number(skill.price).toFixed(2);
+    $('go').textContent = '生成付款二维码（¥' + Number(skill.price).toFixed(2) + '）';
+  }).catch(() => { $('name').textContent = '加载失败'; showErr('技能信息加载失败，请刷新页面'); });
+
+  $('go').addEventListener('click', async () => {
+    const input = $('input').value.trim();
+    if (!input) { showErr('请先写下你的需求'); $('input').focus(); return; }
+    $('err').style.display = 'none';
+    $('go').disabled = true; $('go').textContent = '正在生成付款二维码…';
+    try {
+      const r = await fetch('/api/orders', { method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({ slug, input }) });
+      const data = await r.json().catch(() => ({}));
+      if (!r.ok || !data.id) throw new Error(data.error || ('下单失败（HTTP ' + r.status + '）'));
+      orderId = data.id;
+      $('amt').textContent = Number(data.amount).toFixed(2);
+      $('qr').src = data.qrUrl;
+      $('payLink').href = data.payLink;
+      $('formArea').style.display = 'none';
+      $('payArea').style.display = 'block';
+      $('statusText').textContent = '等待付款…（生成二维码后请用支付宝扫码）';
+      expireAt = Date.now() + 15 * 60 * 1000;
+      state = 'paying';
+      startPoll();
+      tickTimer = setInterval(tick, 1000);
+      $('payArea').scrollIntoView({ behavior:'smooth', block:'start' });
+    } catch (e) {
+      showErr(e.message || String(e));
+      $('go').disabled = false;
+      $('go').textContent = '生成付款二维码（¥' + Number((skill && skill.price) || 0).toFixed(2) + '）';
+    }
+  });
+
+  function tick(){
+    if (state !== 'paying') return;
+    const left = Math.max(0, expireAt - Date.now());
+    const m = Math.floor(left / 60000), s = Math.floor((left % 60000) / 1000);
+    if (left > 0) $('statusText').textContent = '等待付款…（付款码剩余 ' + m + ':' + String(s).padStart(2,'0') + '，付款后自动出成品）';
+  }
+
+  function startPoll(){
+    stopPoll();
+    pollTimer = setInterval(poll, 2500);
+    poll();
+  }
+  function stopPoll(){ if (pollTimer) { clearInterval(pollTimer); pollTimer = null; } if (tickTimer) { clearInterval(tickTimer); tickTimer = null; } }
+
+  async function poll(){
+    if (!orderId || state !== 'paying') return;
+    try {
+      const r = await fetch('/api/orders/' + orderId, { cache: 'no-store' });
+      if (!r.ok) return;
+      const d = await r.json();
+      if (d.status === 'paid' && d.result) {
+        state = 'paid'; stopPoll();
+        $('payArea').style.display = 'none';
+        $('result').textContent = d.result;
+        $('doneArea').style.display = 'block';
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      } else if (d.status === 'expired' || d.status === 'failed') {
+        state = 'expired'; stopPoll();
+        $('statusText').textContent = d.error || '付款码已过期或等待超时，请重新生成';
+        const st = $('status');
+        st.style.background = '#fffaeb'; st.style.borderColor = '#fedf89'; st.style.color = '#b54708';
+        st.querySelector('.spinner').style.display = 'none';
+        addRetryButton();
+      } else if (d.status === 'pending') {
+        if (expireAt <= Date.now()) {
+          state = 'expired'; stopPoll();
+          $('statusText').textContent = '二维码已过期，请重新生成';
+          $('status').style.background = '#fffaeb'; $('status').style.borderColor = '#fedf89'; $('status').style.color = '#b54708';
+          $('status').querySelector('.spinner').style.display = 'none';
+          addRetryButton();
+        }
+      }
+    } catch (e) { /* 网络抖动，下次再查 */ }
+  }
+
+  function addRetryButton(){
+    if ($('retryBtn')) return;
+    const b = document.createElement('button');
+    b.className = 'btn ghost'; b.id = 'retryBtn'; b.style.marginLeft = '10px'; b.style.minHeight = '34px'; b.style.padding = '6px 14px'; b.style.fontSize = '14px';
+    b.textContent = '重新生成';
+    b.addEventListener('click', () => location.reload());
+    $('status').appendChild(b);
+  }
+
+  $('copyBtn').addEventListener('click', async () => {
+    const t = $('result').textContent || '';
+    try { await navigator.clipboard.writeText(t); $('copyBtn').textContent = '已复制 ✓'; setTimeout(() => $('copyBtn').textContent = '复制成品', 1800); }
+    catch (e) { $('copyBtn').textContent = '复制失败，请手动选择复制'; }
+  });
+})();
+</script>
+</body>
+</html>
