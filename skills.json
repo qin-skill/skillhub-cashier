@@ -1,0 +1,1594 @@
+[
+ {
+  "slug": "ashare-stock-pro",
+  "name": "A股个股分析",
+  "price": 9.9,
+  "hubPrice": 9.9,
+  "category": "专业服务",
+  "categoryKey": "professional"
+ },
+ {
+  "slug": "ashare-review-pro",
+  "name": "A股复盘策略",
+  "price": 9.9,
+  "hubPrice": 9.9,
+  "category": "专业服务",
+  "categoryKey": "professional"
+ },
+ {
+  "slug": "ashare-premarket-pro",
+  "name": "A股早盘短线",
+  "price": 9.9,
+  "hubPrice": 9.9,
+  "category": "专业服务",
+  "categoryKey": "professional"
+ },
+ {
+  "slug": "zh-esgreport",
+  "name": "ESG报告",
+  "price": 9.9,
+  "hubPrice": 9.9,
+  "category": "专业服务",
+  "categoryKey": "professional"
+ },
+ {
+  "slug": "zh-nda",
+  "name": "保密协议",
+  "price": 9.9,
+  "hubPrice": 9.9,
+  "category": "专业服务",
+  "categoryKey": "professional"
+ },
+ {
+  "slug": "zh-insurance",
+  "name": "保险方案",
+  "price": 9.9,
+  "hubPrice": 9.9,
+  "category": "专业服务",
+  "categoryKey": "professional"
+ },
+ {
+  "slug": "zh-laborcontract",
+  "name": "劳动合同",
+  "price": 9.9,
+  "hubPrice": 9.9,
+  "category": "专业服务",
+  "categoryKey": "professional"
+ },
+ {
+  "slug": "zh-partnership",
+  "name": "合伙协议",
+  "price": 9.9,
+  "hubPrice": 9.9,
+  "category": "专业服务",
+  "categoryKey": "professional"
+ },
+ {
+  "slug": "zh-compliance",
+  "name": "合规审查",
+  "price": 9.9,
+  "hubPrice": 9.9,
+  "category": "专业服务",
+  "categoryKey": "professional"
+ },
+ {
+  "slug": "zh-duediligence",
+  "name": "尽职调查",
+  "price": 9.9,
+  "hubPrice": 9.9,
+  "category": "专业服务",
+  "categoryKey": "professional"
+ },
+ {
+  "slug": "zh-costcontrol",
+  "name": "成本控制",
+  "price": 9.9,
+  "hubPrice": 9.9,
+  "category": "专业服务",
+  "categoryKey": "professional"
+ },
+ {
+  "slug": "zh-tender",
+  "name": "投标文件",
+  "price": 9.9,
+  "hubPrice": 9.9,
+  "category": "专业服务",
+  "categoryKey": "professional"
+ },
+ {
+  "slug": "zh-complaintletter",
+  "name": "投诉函",
+  "price": 9.9,
+  "hubPrice": 9.9,
+  "category": "专业服务",
+  "categoryKey": "professional"
+ },
+ {
+  "slug": "zh-legalopinion",
+  "name": "法律意见书",
+  "price": 9.9,
+  "hubPrice": 9.9,
+  "category": "专业服务",
+  "categoryKey": "professional"
+ },
+ {
+  "slug": "zh-ipfiling",
+  "name": "知识产权申请",
+  "price": 9.9,
+  "hubPrice": 9.9,
+  "category": "专业服务",
+  "categoryKey": "professional"
+ },
+ {
+  "slug": "resume-expert-pro",
+  "name": "简历优化专家",
+  "price": 9.9,
+  "hubPrice": 9.9,
+  "category": "教育学习",
+  "categoryKey": "education"
+ },
+ {
+  "slug": "career-coach-pro",
+  "name": "职业规划辅导",
+  "price": 9.9,
+  "hubPrice": 9.9,
+  "category": "教育学习",
+  "categoryKey": "education"
+ },
+ {
+  "slug": "zh-taxplan",
+  "name": "财税筹划",
+  "price": 9.9,
+  "hubPrice": 9.9,
+  "category": "专业服务",
+  "categoryKey": "professional"
+ },
+ {
+  "slug": "zh-procurement",
+  "name": "采购方案",
+  "price": 9.9,
+  "hubPrice": 9.9,
+  "category": "专业服务",
+  "categoryKey": "professional"
+ },
+ {
+  "slug": "interview-master-pro",
+  "name": "面试通关辅导",
+  "price": 9.9,
+  "hubPrice": 9.9,
+  "category": "教育学习",
+  "categoryKey": "education"
+ },
+ {
+  "slug": "zh-membership",
+  "name": "会员体系",
+  "price": 8.8,
+  "hubPrice": 8.8,
+  "category": "商务运营",
+  "categoryKey": "business-ops"
+ },
+ {
+  "slug": "zh-bmc",
+  "name": "商业模式画布",
+  "price": 8.8,
+  "hubPrice": 8.8,
+  "category": "商务运营",
+  "categoryKey": "business-ops"
+ },
+ {
+  "slug": "zh-marketresearch",
+  "name": "市场调研",
+  "price": 8.8,
+  "hubPrice": 8.8,
+  "category": "商务运营",
+  "categoryKey": "business-ops"
+ },
+ {
+  "slug": "zh-channelplan",
+  "name": "渠道策略",
+  "price": 8.8,
+  "hubPrice": 8.8,
+  "category": "商务运营",
+  "categoryKey": "business-ops"
+ },
+ {
+  "slug": "zh-campaign",
+  "name": "营销活动",
+  "price": 8.8,
+  "hubPrice": 8.8,
+  "category": "商务运营",
+  "categoryKey": "business-ops"
+ },
+ {
+  "slug": "zh-investmentdeck",
+  "name": "融资路演",
+  "price": 8.8,
+  "hubPrice": 8.8,
+  "category": "商务运营",
+  "categoryKey": "business-ops"
+ },
+ {
+  "slug": "zh-questionnaire",
+  "name": "问卷设计",
+  "price": 8.8,
+  "hubPrice": 8.8,
+  "category": "商务运营",
+  "categoryKey": "business-ops"
+ },
+ {
+  "slug": "zh-bi",
+  "name": "BI报表",
+  "price": 6.8,
+  "hubPrice": 6.8,
+  "category": "数据分析",
+  "categoryKey": "data-analysis"
+ },
+ {
+  "slug": "zh-devops",
+  "name": "CI/CD流水线",
+  "price": 6.8,
+  "hubPrice": 6.8,
+  "category": "运维安全",
+  "categoryKey": "it-ops-security"
+ },
+ {
+  "slug": "zh-cohort",
+  "name": "同期群分析",
+  "price": 6.8,
+  "hubPrice": 6.8,
+  "category": "数据分析",
+  "categoryKey": "data-analysis"
+ },
+ {
+  "slug": "zh-backup",
+  "name": "备份方案",
+  "price": 6.8,
+  "hubPrice": 6.8,
+  "category": "运维安全",
+  "categoryKey": "it-ops-security"
+ },
+ {
+  "slug": "zh-container",
+  "name": "容器化方案",
+  "price": 6.8,
+  "hubPrice": 6.8,
+  "category": "运维安全",
+  "categoryKey": "it-ops-security"
+ },
+ {
+  "slug": "zh-disaster",
+  "name": "容灾方案",
+  "price": 6.8,
+  "hubPrice": 6.8,
+  "category": "运维安全",
+  "categoryKey": "it-ops-security"
+ },
+ {
+  "slug": "zh-capacity",
+  "name": "容量规划",
+  "price": 6.8,
+  "hubPrice": 6.8,
+  "category": "运维安全",
+  "categoryKey": "it-ops-security"
+ },
+ {
+  "slug": "zh-attribution",
+  "name": "归因分析",
+  "price": 6.8,
+  "hubPrice": 6.8,
+  "category": "数据分析",
+  "categoryKey": "data-analysis"
+ },
+ {
+  "slug": "zh-incident",
+  "name": "故障复盘",
+  "price": 6.8,
+  "hubPrice": 6.8,
+  "category": "运维安全",
+  "categoryKey": "it-ops-security"
+ },
+ {
+  "slug": "zh-dwdesign",
+  "name": "数仓分层",
+  "price": 6.8,
+  "hubPrice": 6.8,
+  "category": "数据分析",
+  "categoryKey": "data-analysis"
+ },
+ {
+  "slug": "zh-datadict",
+  "name": "数据字典",
+  "price": 6.8,
+  "hubPrice": 6.8,
+  "category": "数据分析",
+  "categoryKey": "data-analysis"
+ },
+ {
+  "slug": "zh-explore",
+  "name": "数据探索",
+  "price": 6.8,
+  "hubPrice": 6.8,
+  "category": "数据分析",
+  "categoryKey": "data-analysis"
+ },
+ {
+  "slug": "zh-quality",
+  "name": "数据质量",
+  "price": 6.8,
+  "hubPrice": 6.8,
+  "category": "数据分析",
+  "categoryKey": "data-analysis"
+ },
+ {
+  "slug": "zh-accesscontrol",
+  "name": "权限设计",
+  "price": 6.8,
+  "hubPrice": 1.5,
+  "category": "运维安全",
+  "categoryKey": "it-ops-security"
+ },
+ {
+  "slug": "zh-accesscontrol-review",
+  "name": "权限设计审查",
+  "price": 6.8,
+  "hubPrice": 2.15,
+  "category": "运维安全",
+  "categoryKey": "it-ops-security"
+ },
+ {
+  "slug": "job-interview-kit",
+  "name": "求职面试助手",
+  "price": 6.8,
+  "hubPrice": 6.8,
+  "category": "教育学习",
+  "categoryKey": "education"
+ },
+ {
+  "slug": "zh-funnelopt",
+  "name": "漏斗优化",
+  "price": 6.8,
+  "hubPrice": 6.8,
+  "category": "数据分析",
+  "categoryKey": "data-analysis"
+ },
+ {
+  "slug": "zh-userprofile",
+  "name": "用户画像",
+  "price": 6.8,
+  "hubPrice": 6.8,
+  "category": "数据分析",
+  "categoryKey": "data-analysis"
+ },
+ {
+  "slug": "zh-retention",
+  "name": "留存分析",
+  "price": 6.8,
+  "hubPrice": 6.8,
+  "category": "数据分析",
+  "categoryKey": "data-analysis"
+ },
+ {
+  "slug": "zh-monitor",
+  "name": "监控告警",
+  "price": 6.8,
+  "hubPrice": 6.8,
+  "category": "运维安全",
+  "categoryKey": "it-ops-security"
+ },
+ {
+  "slug": "zh-statsreport",
+  "name": "统计报告",
+  "price": 6.8,
+  "hubPrice": 6.8,
+  "category": "数据分析",
+  "categoryKey": "data-analysis"
+ },
+ {
+  "slug": "finance-news-brief",
+  "name": "财经新闻早晚报",
+  "price": 6.8,
+  "hubPrice": 6.8,
+  "category": "专业服务",
+  "categoryKey": "professional"
+ },
+ {
+  "slug": "zh-forecast",
+  "name": "趋势预测",
+  "price": 6.8,
+  "hubPrice": 6.8,
+  "category": "数据分析",
+  "categoryKey": "data-analysis"
+ },
+ {
+  "slug": "zh-opsdashboard",
+  "name": "运营看板",
+  "price": 6.8,
+  "hubPrice": 6.8,
+  "category": "数据分析",
+  "categoryKey": "data-analysis"
+ },
+ {
+  "slug": "zh-productdesc",
+  "name": "产品描述",
+  "price": 5.8,
+  "hubPrice": 5.8,
+  "category": "内容创作",
+  "categoryKey": "content-creation"
+ },
+ {
+  "slug": "zh-storyboard",
+  "name": "分镜脚本",
+  "price": 5.8,
+  "hubPrice": 5.8,
+  "category": "内容创作",
+  "categoryKey": "content-creation"
+ },
+ {
+  "slug": "zh-sellingpoint",
+  "name": "卖点提炼",
+  "price": 5.8,
+  "hubPrice": 5.8,
+  "category": "内容创作",
+  "categoryKey": "content-creation"
+ },
+ {
+  "slug": "zh-slogan",
+  "name": "品牌口号",
+  "price": 5.8,
+  "hubPrice": 5.8,
+  "category": "内容创作",
+  "categoryKey": "content-creation"
+ },
+ {
+  "slug": "zh-perftune",
+  "name": "性能调优",
+  "price": 5.8,
+  "hubPrice": 5.8,
+  "category": "开发编程",
+  "categoryKey": "dev-programming"
+ },
+ {
+  "slug": "zh-techspec",
+  "name": "技术设计文档",
+  "price": 5.8,
+  "hubPrice": 5.8,
+  "category": "开发编程",
+  "categoryKey": "dev-programming"
+ },
+ {
+  "slug": "zh-apitest",
+  "name": "接口测试",
+  "price": 5.8,
+  "hubPrice": 1.5,
+  "category": "开发编程",
+  "categoryKey": "dev-programming"
+ },
+ {
+  "slug": "zh-apitest-rewrite",
+  "name": "接口测试改写",
+  "price": 5.8,
+  "hubPrice": 2.5,
+  "category": "开发编程",
+  "categoryKey": "dev-programming"
+ },
+ {
+  "slug": "zh-tutorial",
+  "name": "教程撰写",
+  "price": 5.8,
+  "hubPrice": 5.8,
+  "category": "内容创作",
+  "categoryKey": "content-creation"
+ },
+ {
+  "slug": "zh-dbdesign",
+  "name": "数据库设计",
+  "price": 5.8,
+  "hubPrice": 5.8,
+  "category": "开发编程",
+  "categoryKey": "dev-programming"
+ },
+ {
+  "slug": "zh-crawler",
+  "name": "数据抓取",
+  "price": 5.8,
+  "hubPrice": 5.8,
+  "category": "开发编程",
+  "categoryKey": "dev-programming"
+ },
+ {
+  "slug": "zh-press",
+  "name": "新闻稿",
+  "price": 5.8,
+  "hubPrice": 5.8,
+  "category": "内容创作",
+  "categoryKey": "content-creation"
+ },
+ {
+  "slug": "zh-moments",
+  "name": "朋友圈文案",
+  "price": 5.8,
+  "hubPrice": 5.8,
+  "category": "内容创作",
+  "categoryKey": "content-creation"
+ },
+ {
+  "slug": "zh-architecture",
+  "name": "架构设计",
+  "price": 5.8,
+  "hubPrice": 5.8,
+  "category": "开发编程",
+  "categoryKey": "dev-programming"
+ },
+ {
+  "slug": "zh-reviewarticle",
+  "name": "测评文案",
+  "price": 5.8,
+  "hubPrice": 5.8,
+  "category": "内容创作",
+  "categoryKey": "content-creation"
+ },
+ {
+  "slug": "zh-zhihu",
+  "name": "知乎回答",
+  "price": 5.8,
+  "hubPrice": 5.8,
+  "category": "内容创作",
+  "categoryKey": "content-creation"
+ },
+ {
+  "slug": "zh-seedpost",
+  "name": "种草笔记",
+  "price": 5.8,
+  "hubPrice": 5.8,
+  "category": "内容创作",
+  "categoryKey": "content-creation"
+ },
+ {
+  "slug": "zh-script",
+  "name": "自动化脚本",
+  "price": 5.8,
+  "hubPrice": 5.8,
+  "category": "开发编程",
+  "categoryKey": "dev-programming"
+ },
+ {
+  "slug": "zh-detailpage",
+  "name": "详情页文案",
+  "price": 5.8,
+  "hubPrice": 5.8,
+  "category": "内容创作",
+  "categoryKey": "content-creation"
+ },
+ {
+  "slug": "zh-softarticle",
+  "name": "软文",
+  "price": 5.8,
+  "hubPrice": 5.8,
+  "category": "内容创作",
+  "categoryKey": "content-creation"
+ },
+ {
+  "slug": "zh-braingstorm",
+  "name": "选题脑暴",
+  "price": 5.8,
+  "hubPrice": 5.8,
+  "category": "内容创作",
+  "categoryKey": "content-creation"
+ },
+ {
+  "slug": "zh-mcp-dev",
+  "name": "MCP 服务开发",
+  "price": 4.9,
+  "hubPrice": 4.9,
+  "category": "开发编程",
+  "categoryKey": "dev-programming"
+ },
+ {
+  "slug": "zh-growth-diagnostic",
+  "name": "增长诊断专家包",
+  "price": 4.9,
+  "hubPrice": 4.9,
+  "category": "商务运营",
+  "categoryKey": "business-ops"
+ },
+ {
+  "slug": "zh-concept",
+  "name": "概念讲解",
+  "price": 4.8,
+  "hubPrice": 4.8,
+  "category": "教育学习",
+  "categoryKey": "education"
+ },
+ {
+  "slug": "zh-mindmap",
+  "name": "知识导图",
+  "price": 4.8,
+  "hubPrice": 4.8,
+  "category": "教育学习",
+  "categoryKey": "education"
+ },
+ {
+  "slug": "zh-lecture",
+  "name": "讲稿",
+  "price": 4.8,
+  "hubPrice": 4.8,
+  "category": "教育学习",
+  "categoryKey": "education"
+ },
+ {
+  "slug": "zh-readingnotes",
+  "name": "读书笔记",
+  "price": 4.8,
+  "hubPrice": 4.8,
+  "category": "教育学习",
+  "categoryKey": "education"
+ },
+ {
+  "slug": "zh-courseware",
+  "name": "课件大纲",
+  "price": 4.8,
+  "hubPrice": 4.8,
+  "category": "教育学习",
+  "categoryKey": "education"
+ },
+ {
+  "slug": "zh-research-brief",
+  "name": "多源调研简报",
+  "price": 4.6,
+  "hubPrice": 4.6,
+  "category": "知识管理",
+  "categoryKey": "knowledge-management"
+ },
+ {
+  "slug": "zh-contract-draft",
+  "name": "合同与方案撰写",
+  "price": 4.3,
+  "hubPrice": 4.3,
+  "category": "专业服务",
+  "categoryKey": "professional"
+ },
+ {
+  "slug": "zh-valuation",
+  "name": "估值框架",
+  "price": 4.0,
+  "hubPrice": 4.0,
+  "category": "商务运营",
+  "categoryKey": "business-ops"
+ },
+ {
+  "slug": "zh-pricing-plan",
+  "name": "定价策略",
+  "price": 4.0,
+  "hubPrice": 4.0,
+  "category": "商务运营",
+  "categoryKey": "business-ops"
+ },
+ {
+  "slug": "zh-debug-guide",
+  "name": "系统排障",
+  "price": 3.5,
+  "hubPrice": 3.5,
+  "category": "开发编程",
+  "categoryKey": "dev-programming"
+ },
+ {
+  "slug": "zh-fin-notes",
+  "name": "财报附注",
+  "price": 3.5,
+  "hubPrice": 3.5,
+  "category": "商务运营",
+  "categoryKey": "business-ops"
+ },
+ {
+  "slug": "zh-code-review",
+  "name": "代码审查",
+  "price": 3.0,
+  "hubPrice": 3.0,
+  "category": "开发编程",
+  "categoryKey": "dev-programming"
+ },
+ {
+  "slug": "zh-audit",
+  "name": "审计底稿",
+  "price": 3.0,
+  "hubPrice": 3.0,
+  "category": "商务运营",
+  "categoryKey": "business-ops"
+ },
+ {
+  "slug": "zh-churn-save",
+  "name": "流失挽回",
+  "price": 3.0,
+  "hubPrice": 3.0,
+  "category": "商务运营",
+  "categoryKey": "business-ops"
+ },
+ {
+  "slug": "zh-study-abroad",
+  "name": "留学文书",
+  "price": 3.0,
+  "hubPrice": 3.0,
+  "category": "教育学习",
+  "categoryKey": "education"
+ },
+ {
+  "slug": "zh-site-seo-check",
+  "name": "网站 SEO 全面体检",
+  "price": 3.0,
+  "hubPrice": 3.0,
+  "category": "商务运营",
+  "categoryKey": "business-ops"
+ },
+ {
+  "slug": "zh-litigation",
+  "name": "诉讼材料整理",
+  "price": 3.0,
+  "hubPrice": 3.0,
+  "category": "办公效率",
+  "categoryKey": "office-efficiency"
+ },
+ {
+  "slug": "zh-okr",
+  "name": "OKR制定",
+  "price": 2.8,
+  "hubPrice": 2.8,
+  "category": "办公效率",
+  "categoryKey": "office-efficiency"
+ },
+ {
+  "slug": "zh-handover",
+  "name": "交接文档",
+  "price": 2.8,
+  "hubPrice": 2.8,
+  "category": "办公效率",
+  "categoryKey": "office-efficiency"
+ },
+ {
+  "slug": "zh-approval",
+  "name": "审批申请",
+  "price": 2.8,
+  "hubPrice": 2.8,
+  "category": "办公效率",
+  "categoryKey": "office-efficiency"
+ },
+ {
+  "slug": "zh-jobdesc",
+  "name": "岗位说明",
+  "price": 2.8,
+  "hubPrice": 2.8,
+  "category": "办公效率",
+  "categoryKey": "office-efficiency"
+ },
+ {
+  "slug": "zh-schedule",
+  "name": "日程规划",
+  "price": 2.8,
+  "hubPrice": 2.8,
+  "category": "办公效率",
+  "categoryKey": "office-efficiency"
+ },
+ {
+  "slug": "zh-monthlyreport",
+  "name": "月报",
+  "price": 2.8,
+  "hubPrice": 2.8,
+  "category": "办公效率",
+  "categoryKey": "office-efficiency"
+ },
+ {
+  "slug": "zh-checklist",
+  "name": "核查清单",
+  "price": 2.8,
+  "hubPrice": 2.8,
+  "category": "办公效率",
+  "categoryKey": "office-efficiency"
+ },
+ {
+  "slug": "zh-resumescreen",
+  "name": "简历筛选",
+  "price": 2.8,
+  "hubPrice": 2.8,
+  "category": "办公效率",
+  "categoryKey": "office-efficiency"
+ },
+ {
+  "slug": "zh-notice",
+  "name": "通知公告",
+  "price": 2.8,
+  "hubPrice": 2.8,
+  "category": "办公效率",
+  "categoryKey": "office-efficiency"
+ },
+ {
+  "slug": "zh-invitation",
+  "name": "邀请函",
+  "price": 2.8,
+  "hubPrice": 2.8,
+  "category": "办公效率",
+  "categoryKey": "office-efficiency"
+ },
+ {
+  "slug": "zh-ab-test",
+  "name": "AB 测试设计",
+  "price": 2.5,
+  "hubPrice": 2.5,
+  "category": "商务运营",
+  "categoryKey": "business-ops"
+ },
+ {
+  "slug": "zh-pitch",
+  "name": "商业计划书",
+  "price": 2.5,
+  "hubPrice": 8.8,
+  "category": "商务运营",
+  "categoryKey": "business-ops"
+ },
+ {
+  "slug": "zh-trademark",
+  "name": "商标注册",
+  "price": 2.5,
+  "hubPrice": 2.5,
+  "category": "专业服务",
+  "categoryKey": "professional"
+ },
+ {
+  "slug": "zh-fund-check",
+  "name": "基金持仓诊断",
+  "price": 2.5,
+  "hubPrice": 2.5,
+  "category": "商务运营",
+  "categoryKey": "business-ops"
+ },
+ {
+  "slug": "zh-lit-review",
+  "name": "文献综述",
+  "price": 2.5,
+  "hubPrice": 2.5,
+  "category": "教育学习",
+  "categoryKey": "education"
+ },
+ {
+  "slug": "zh-tax",
+  "name": "税务筹划",
+  "price": 2.5,
+  "hubPrice": 9.9,
+  "category": "专业服务",
+  "categoryKey": "professional"
+ },
+ {
+  "slug": "zh-competitor",
+  "name": "竞品分析",
+  "price": 2.5,
+  "hubPrice": 2.5,
+  "category": "办公效率",
+  "categoryKey": "office-efficiency"
+ },
+ {
+  "slug": "zh-perf-plan",
+  "name": "绩效方案",
+  "price": 2.5,
+  "hubPrice": 2.5,
+  "category": "商务运营",
+  "categoryKey": "business-ops"
+ },
+ {
+  "slug": "zh-research",
+  "name": "行业研究",
+  "price": 2.5,
+  "hubPrice": 9.9,
+  "category": "专业服务",
+  "categoryKey": "professional"
+ },
+ {
+  "slug": "zh-paper-polish",
+  "name": "论文润色",
+  "price": 2.5,
+  "hubPrice": 2.5,
+  "category": "教育学习",
+  "categoryKey": "education"
+ },
+ {
+  "slug": "zh-finance",
+  "name": "财务分析",
+  "price": 2.5,
+  "hubPrice": 9.9,
+  "category": "专业服务",
+  "categoryKey": "professional"
+ },
+ {
+  "slug": "zh-data-review",
+  "name": "数据分析审查",
+  "price": 2.3,
+  "hubPrice": 6.8,
+  "category": "数据分析",
+  "categoryKey": "data-analysis"
+ },
+ {
+  "slug": "zh-geo-optimizer",
+  "name": "AI 搜索优化 GEO",
+  "price": 2.0,
+  "hubPrice": 2.0,
+  "category": "商务运营",
+  "categoryKey": "business-ops"
+ },
+ {
+  "slug": "zh-sql-opt",
+  "name": "SQL优化",
+  "price": 2.0,
+  "hubPrice": 2.0,
+  "category": "开发编程",
+  "categoryKey": "dev-programming"
+ },
+ {
+  "slug": "zh-novel-outline",
+  "name": "中文小说大纲",
+  "price": 2.0,
+  "hubPrice": 2.0,
+  "category": "内容创作",
+  "categoryKey": "content-creation"
+ },
+ {
+  "slug": "zh-growth",
+  "name": "增长方案",
+  "price": 2.0,
+  "hubPrice": 8.8,
+  "category": "商务运营",
+  "categoryKey": "business-ops"
+ },
+ {
+  "slug": "zh-security",
+  "name": "安全审查",
+  "price": 2.0,
+  "hubPrice": 6.8,
+  "category": "运维安全",
+  "categoryKey": "it-ops-security"
+ },
+ {
+  "slug": "zh-proposal",
+  "name": "开题报告",
+  "price": 2.0,
+  "hubPrice": 2.0,
+  "category": "教育学习",
+  "categoryKey": "education"
+ },
+ {
+  "slug": "zh-ad-review",
+  "name": "投放数据复盘",
+  "price": 2.0,
+  "hubPrice": 2.0,
+  "category": "内容创作",
+  "categoryKey": "content-creation"
+ },
+ {
+  "slug": "zh-legal",
+  "name": "法律文书",
+  "price": 2.0,
+  "hubPrice": 9.9,
+  "category": "专业服务",
+  "categoryKey": "professional"
+ },
+ {
+  "slug": "zh-regulation",
+  "name": "法规条文解读",
+  "price": 2.0,
+  "hubPrice": 2.0,
+  "category": "专业服务",
+  "categoryKey": "professional"
+ },
+ {
+  "slug": "zh-cashflow",
+  "name": "现金流预测",
+  "price": 2.0,
+  "hubPrice": 2.0,
+  "category": "商务运营",
+  "categoryKey": "business-ops"
+ },
+ {
+  "slug": "zh-private-sop",
+  "name": "私域SOP",
+  "price": 2.0,
+  "hubPrice": 2.0,
+  "category": "内容创作",
+  "categoryKey": "content-creation"
+ },
+ {
+  "slug": "zh-referral-plan",
+  "name": "裂变推荐活动",
+  "price": 2.0,
+  "hubPrice": 2.0,
+  "category": "商务运营",
+  "categoryKey": "business-ops"
+ },
+ {
+  "slug": "zh-method",
+  "name": "论文方法段",
+  "price": 2.0,
+  "hubPrice": 2.0,
+  "category": "办公效率",
+  "categoryKey": "office-efficiency"
+ },
+ {
+  "slug": "zh-review-insight",
+  "name": "评论洞察",
+  "price": 2.0,
+  "hubPrice": 2.0,
+  "category": "办公效率",
+  "categoryKey": "office-efficiency"
+ },
+ {
+  "slug": "zh-negotiation",
+  "name": "谈判策略",
+  "price": 2.0,
+  "hubPrice": 8.8,
+  "category": "商务运营",
+  "categoryKey": "business-ops"
+ },
+ {
+  "slug": "zh-risk",
+  "name": "风险评估",
+  "price": 2.0,
+  "hubPrice": 9.9,
+  "category": "专业服务",
+  "categoryKey": "professional"
+ },
+ {
+  "slug": "zh-metrics",
+  "name": "指标体系",
+  "price": 1.8,
+  "hubPrice": 6.8,
+  "category": "数据分析",
+  "categoryKey": "data-analysis"
+ },
+ {
+  "slug": "office-sop-write",
+  "name": "SOP流程编写",
+  "price": 1.5,
+  "hubPrice": 1.5,
+  "category": "办公效率",
+  "categoryKey": "office-efficiency"
+ },
+ {
+  "slug": "zh-copy-craft",
+  "name": "中文营销文案工坊",
+  "price": 1.5,
+  "hubPrice": 1.5,
+  "category": "内容创作",
+  "categoryKey": "content-creation"
+ },
+ {
+  "slug": "zh-contract",
+  "name": "合同",
+  "price": 1.5,
+  "hubPrice": 9.9,
+  "category": "专业服务",
+  "categoryKey": "professional"
+ },
+ {
+  "slug": "zh-story",
+  "name": "品牌故事",
+  "price": 1.5,
+  "hubPrice": 5.8,
+  "category": "内容创作",
+  "categoryKey": "content-creation"
+ },
+ {
+  "slug": "zh-training",
+  "name": "培训课件",
+  "price": 1.5,
+  "hubPrice": 0.5,
+  "category": "办公效率",
+  "categoryKey": "office-efficiency"
+ },
+ {
+  "slug": "zh-exp-data",
+  "name": "实验数据整理",
+  "price": 1.5,
+  "hubPrice": 1.5,
+  "category": "教育学习",
+  "categoryKey": "education"
+ },
+ {
+  "slug": "zh-report",
+  "name": "工作报告",
+  "price": 1.5,
+  "hubPrice": 2.8,
+  "category": "办公效率",
+  "categoryKey": "office-efficiency"
+ },
+ {
+  "slug": "zh-dashboard",
+  "name": "数据看板",
+  "price": 1.5,
+  "hubPrice": 6.8,
+  "category": "数据分析",
+  "categoryKey": "data-analysis"
+ },
+ {
+  "slug": "zh-article-illustration",
+  "name": "文章配图生成",
+  "price": 1.5,
+  "hubPrice": 1.5,
+  "category": "设计媒体",
+  "categoryKey": "design-media"
+ },
+ {
+  "slug": "zh-funnel",
+  "name": "漏斗分析",
+  "price": 1.5,
+  "hubPrice": 6.8,
+  "category": "数据分析",
+  "categoryKey": "data-analysis"
+ },
+ {
+  "slug": "zh-slide-design",
+  "name": "演示文稿设计",
+  "price": 1.5,
+  "hubPrice": 1.5,
+  "category": "设计媒体",
+  "categoryKey": "design-media"
+ },
+ {
+  "slug": "zh-userresearch",
+  "name": "用户研究",
+  "price": 1.5,
+  "hubPrice": 6.8,
+  "category": "数据分析",
+  "categoryKey": "data-analysis"
+ },
+ {
+  "slug": "zh-pdp",
+  "name": "电商详情页",
+  "price": 1.5,
+  "hubPrice": 1.5,
+  "category": "内容创作",
+  "categoryKey": "content-creation"
+ },
+ {
+  "slug": "zh-live-script",
+  "name": "直播话术",
+  "price": 1.5,
+  "hubPrice": 1.5,
+  "category": "内容创作",
+  "categoryKey": "content-creation"
+ },
+ {
+  "slug": "zh-short-video",
+  "name": "短视频脚本",
+  "price": 1.5,
+  "hubPrice": 1.5,
+  "category": "办公效率",
+  "categoryKey": "office-efficiency"
+ },
+ {
+  "slug": "zh-defense",
+  "name": "答辩准备",
+  "price": 1.5,
+  "hubPrice": 1.5,
+  "category": "教育学习",
+  "categoryKey": "education"
+ },
+ {
+  "slug": "zh-resume",
+  "name": "简历优化",
+  "price": 1.5,
+  "hubPrice": 1.5,
+  "category": "商务运营",
+  "categoryKey": "business-ops"
+ },
+ {
+  "slug": "zh-refactor",
+  "name": "重构方案",
+  "price": 1.5,
+  "hubPrice": 1.5,
+  "category": "开发编程",
+  "categoryKey": "dev-programming"
+ },
+ {
+  "slug": "zh-prd",
+  "name": "需求文档",
+  "price": 1.5,
+  "hubPrice": 1.5,
+  "category": "开发编程",
+  "categoryKey": "dev-programming"
+ },
+ {
+  "slug": "zh-interview",
+  "name": "面试问答",
+  "price": 1.5,
+  "hubPrice": 1.5,
+  "category": "办公效率",
+  "categoryKey": "office-efficiency"
+ },
+ {
+  "slug": "zh-budget",
+  "name": "预算编制",
+  "price": 1.5,
+  "hubPrice": 1.5,
+  "category": "商务运营",
+  "categoryKey": "business-ops"
+ },
+ {
+  "slug": "zh-seo",
+  "name": "SEO优化",
+  "price": 1.2,
+  "hubPrice": 5.8,
+  "category": "内容创作",
+  "categoryKey": "content-creation"
+ },
+ {
+  "slug": "zh-wechat-article",
+  "name": "公众号长文",
+  "price": 1.2,
+  "hubPrice": 1.2,
+  "category": "内容创作",
+  "categoryKey": "content-creation"
+ },
+ {
+  "slug": "zh-tracking",
+  "name": "埋点方案",
+  "price": 1.2,
+  "hubPrice": 1.2,
+  "category": "办公效率",
+  "categoryKey": "office-efficiency"
+ },
+ {
+  "slug": "zh-exam",
+  "name": "备考计划",
+  "price": 1.2,
+  "hubPrice": 4.8,
+  "category": "教育学习",
+  "categoryKey": "education"
+ },
+ {
+  "slug": "zh-cs-script",
+  "name": "客服话术库",
+  "price": 1.2,
+  "hubPrice": 1.2,
+  "category": "商务运营",
+  "categoryKey": "business-ops"
+ },
+ {
+  "slug": "zh-ad-creative",
+  "name": "效果广告素材工厂",
+  "price": 1.2,
+  "hubPrice": 1.2,
+  "category": "内容创作",
+  "categoryKey": "content-creation"
+ },
+ {
+  "slug": "zh-log",
+  "name": "日志分析",
+  "price": 1.2,
+  "hubPrice": 6.8,
+  "category": "运维安全",
+  "categoryKey": "it-ops-security"
+ },
+ {
+  "slug": "zh-topicplan",
+  "name": "选题规划",
+  "price": 1.2,
+  "hubPrice": 5.8,
+  "category": "内容创作",
+  "categoryKey": "content-creation"
+ },
+ {
+  "slug": "zh-article",
+  "name": "长篇文章",
+  "price": 1.2,
+  "hubPrice": 5.8,
+  "category": "内容创作",
+  "categoryKey": "content-creation"
+ },
+ {
+  "slug": "zh-api-doc",
+  "name": "API文档",
+  "price": 1.0,
+  "hubPrice": 1.0,
+  "category": "办公效率",
+  "categoryKey": "office-efficiency"
+ },
+ {
+  "slug": "zh-sql",
+  "name": "SQL查询",
+  "price": 1.0,
+  "hubPrice": 6.8,
+  "category": "数据分析",
+  "categoryKey": "data-analysis"
+ },
+ {
+  "slug": "zh-meeting",
+  "name": "会议纪要",
+  "price": 1.0,
+  "hubPrice": 1.0,
+  "category": "办公效率",
+  "categoryKey": "office-efficiency"
+ },
+ {
+  "slug": "zh-customer",
+  "name": "客诉处理",
+  "price": 1.0,
+  "hubPrice": 8.8,
+  "category": "商务运营",
+  "categoryKey": "business-ops"
+ },
+ {
+  "slug": "zh-reconcile",
+  "name": "对账核对",
+  "price": 1.0,
+  "hubPrice": 1.0,
+  "category": "商务运营",
+  "categoryKey": "business-ops"
+ },
+ {
+  "slug": "zh-api",
+  "name": "接口文档",
+  "price": 1.0,
+  "hubPrice": 1.5,
+  "category": "开发编程",
+  "categoryKey": "dev-programming"
+ },
+ {
+  "slug": "zh-lesson",
+  "name": "教案设计",
+  "price": 1.0,
+  "hubPrice": 1.0,
+  "category": "教育学习",
+  "categoryKey": "education"
+ },
+ {
+  "slug": "zh-review-report",
+  "name": "述职报告",
+  "price": 1.0,
+  "hubPrice": 1.0,
+  "category": "办公效率",
+  "categoryKey": "office-efficiency"
+ },
+ {
+  "slug": "zh-exercise",
+  "name": "习题解析",
+  "price": 0.8,
+  "hubPrice": 0.8,
+  "category": "教育学习",
+  "categoryKey": "education"
+ },
+ {
+  "slug": "office-doc-polish",
+  "name": "公文润色",
+  "price": 0.8,
+  "hubPrice": 1.4,
+  "category": "办公效率",
+  "categoryKey": "office-efficiency"
+ },
+ {
+  "slug": "zh-cold-email",
+  "name": "外贸开发信",
+  "price": 0.8,
+  "hubPrice": 0.8,
+  "category": "商务运营",
+  "categoryKey": "business-ops"
+ },
+ {
+  "slug": "zh-podcast",
+  "name": "播客提纲",
+  "price": 0.8,
+  "hubPrice": 0.8,
+  "category": "内容创作",
+  "categoryKey": "content-creation"
+ },
+ {
+  "slug": "zh-data-clean",
+  "name": "数据清洗",
+  "price": 0.8,
+  "hubPrice": 0.8,
+  "category": "办公效率",
+  "categoryKey": "office-efficiency"
+ },
+ {
+  "slug": "zh-copy-audit",
+  "name": "文案体检七遍法",
+  "price": 0.8,
+  "hubPrice": 0.8,
+  "category": "内容创作",
+  "categoryKey": "content-creation"
+ },
+ {
+  "slug": "zh-testcase",
+  "name": "测试用例",
+  "price": 0.8,
+  "hubPrice": 0.8,
+  "category": "办公效率",
+  "categoryKey": "office-efficiency"
+ },
+ {
+  "slug": "zh-med-summary",
+  "name": "病历摘要",
+  "price": 0.8,
+  "hubPrice": 0.8,
+  "category": "办公效率",
+  "categoryKey": "office-efficiency"
+ },
+ {
+  "slug": "zh-travel-plan",
+  "name": "行程规划",
+  "price": 0.8,
+  "hubPrice": 0.8,
+  "category": "专业服务",
+  "categoryKey": "professional"
+ },
+ {
+  "slug": "zh-retro",
+  "name": "项目复盘",
+  "price": 0.8,
+  "hubPrice": 0.8,
+  "category": "商务运营",
+  "categoryKey": "business-ops"
+ },
+ {
+  "slug": "zh-title",
+  "name": "标题优化",
+  "price": 0.6,
+  "hubPrice": 5.8,
+  "category": "内容创作",
+  "categoryKey": "content-creation"
+ },
+ {
+  "slug": "zh-pdf-reader",
+  "name": "PDF 长文档阅读",
+  "price": 0.5,
+  "hubPrice": 0.5,
+  "category": "办公效率",
+  "categoryKey": "office-efficiency"
+ },
+ {
+  "slug": "zh-goal-prompt",
+  "name": "任务指令成稿",
+  "price": 0.5,
+  "hubPrice": 0.5,
+  "category": "AI 智能体",
+  "categoryKey": "ai-agent"
+ },
+ {
+  "slug": "zh-health-report",
+  "name": "体检报告解读",
+  "price": 0.5,
+  "hubPrice": 0.5,
+  "category": "办公效率",
+  "categoryKey": "office-efficiency"
+ },
+ {
+  "slug": "zh-fitness",
+  "name": "健身计划",
+  "price": 0.5,
+  "hubPrice": 0.5,
+  "category": "专业服务",
+  "categoryKey": "professional"
+ },
+ {
+  "slug": "zh-invoice",
+  "name": "发票核验",
+  "price": 0.5,
+  "hubPrice": 0.5,
+  "category": "办公效率",
+  "categoryKey": "office-efficiency"
+ },
+ {
+  "slug": "zh-email",
+  "name": "商务邮件",
+  "price": 0.5,
+  "hubPrice": 0.5,
+  "category": "办公效率",
+  "categoryKey": "office-efficiency"
+ },
+ {
+  "slug": "zh-reimburse",
+  "name": "报销整理",
+  "price": 0.5,
+  "hubPrice": 0.5,
+  "category": "办公效率",
+  "categoryKey": "office-efficiency"
+ },
+ {
+  "slug": "zh-med-list",
+  "name": "用药清单",
+  "price": 0.5,
+  "hubPrice": 0.5,
+  "category": "专业服务",
+  "categoryKey": "professional"
+ },
+ {
+  "slug": "zh-sleep",
+  "name": "睡眠改善",
+  "price": 0.5,
+  "hubPrice": 0.5,
+  "category": "办公效率",
+  "categoryKey": "office-efficiency"
+ },
+ {
+  "slug": "office-email-reply",
+  "name": "邮件回复起草",
+  "price": 0.5,
+  "hubPrice": 1.5,
+  "category": "办公效率",
+  "categoryKey": "office-efficiency"
+ },
+ {
+  "slug": "zh-meal",
+  "name": "食谱搭配",
+  "price": 0.5,
+  "hubPrice": 0.5,
+  "category": "专业服务",
+  "categoryKey": "professional"
+ },
+ {
+  "slug": "zh-deep-work",
+  "name": "专注时间规划",
+  "price": 0.4,
+  "hubPrice": 0.4,
+  "category": "办公效率",
+  "categoryKey": "office-efficiency"
+ },
+ {
+  "slug": "zh-excel-formula",
+  "name": "Excel 公式生成",
+  "price": 0.3,
+  "hubPrice": 0.3,
+  "category": "办公效率",
+  "categoryKey": "office-efficiency"
+ },
+ {
+  "slug": "zh-deai-polish",
+  "name": "中文去 AI 味润色",
+  "price": 0.3,
+  "hubPrice": 0.3,
+  "category": "内容创作",
+  "categoryKey": "content-creation"
+ },
+ {
+  "slug": "zh-handoff-doc",
+  "name": "交接文档",
+  "price": 0.3,
+  "hubPrice": 0.3,
+  "category": "办公效率",
+  "categoryKey": "office-efficiency"
+ },
+ {
+  "slug": "zh-inbox-triage",
+  "name": "收件箱清理",
+  "price": 0.3,
+  "hubPrice": 0.3,
+  "category": "办公效率",
+  "categoryKey": "office-efficiency"
+ },
+ {
+  "slug": "zh-regex",
+  "name": "正则表达式",
+  "price": 0.3,
+  "hubPrice": 0.3,
+  "category": "开发编程",
+  "categoryKey": "dev-programming"
+ },
+ {
+  "slug": "zh-prompt-slim",
+  "name": "中文提示词瘦身压缩",
+  "price": 0.2,
+  "hubPrice": 0.2,
+  "category": "AI 智能体",
+  "categoryKey": "ai-agent"
+ },
+ {
+  "slug": "zh-weekly-report",
+  "name": "周报月报成稿",
+  "price": 0.2,
+  "hubPrice": 0.2,
+  "category": "办公效率",
+  "categoryKey": "office-efficiency"
+ },
+ {
+  "slug": "zh-meeting-minutes",
+  "name": "会议纪要整理",
+  "price": 0.1,
+  "hubPrice": 0.1,
+  "category": "办公效率",
+  "categoryKey": "office-efficiency"
+ }
+]
