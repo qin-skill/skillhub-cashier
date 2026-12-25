@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>中文技能铺 · 扫码付</title>
+<style>
+  :root{
+    --bg:#f5f6f8; --card:#ffffff; --ink:#1c2333; --sub:#667085; --line:#e6e8ee;
+    --brand:#1a6dff; --brand-ink:#ffffff; --price:#d92d20; --chip:#eef3ff; --chip-ink:#1a56db;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;line-height:1.5}
+  .top{background:linear-gradient(135deg,#0b2a6b 0%,#1a6dff 100%);color:#fff;padding:28px 20px 22px}
+  .top .wrap{max-width:1080px;margin:0 auto}
+  .brand{display:flex;align-items:center;gap:10px;font-size:22px;font-weight:700;letter-spacing:.5px}
+  .brand .dot{width:10px;height:10px;border-radius:50%;background:#7dd3fc;box-shadow:0 0 0 4px rgba(125,211,252,.25)}
+  .tag{margin-top:6px;font-size:14px;opacity:.86}
+  .bar{max-width:1080px;margin:18px auto 0;padding:0 20px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+  .search{flex:1;min-width:220px;display:flex;align-items:center;background:#fff;border-radius:12px;padding:0 14px;height:44px;box-shadow:0 6px 18px rgba(10,30,80,.12)}
+  .search input{flex:1;border:0;outline:0;font-size:15px;background:transparent;color:var(--ink)}
+  .meta{color:var(--sub);font-size:13px;padding:14px 20px 0;max-width:1080px;margin:0 auto}
+  .grid{max-width:1080px;margin:0 auto;padding:14px 20px 50px;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+  .card{display:flex;flex-direction:column;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 14px 12px;text-decoration:none;color:inherit;transition:.15s;min-height:96px}
+  .card:hover{border-color:#b9ccff;box-shadow:0 8px 22px rgba(26,109,255,.12);transform:translateY(-1px)}
+  .card .name{font-size:15px;font-weight:600}
+  .card .row{display:flex;align-items:center;justify-content:space-between;margin-top:auto;gap:8px}
+  .price{color:var(--price);font-weight:700;font-size:17px}
+  .price small{font-weight:500;font-size:12px;margin-right:1px}
+  .chip{font-size:12px;color:var(--chip-ink);background:var(--chip);padding:2px 8px;border-radius:999px;white-space:nowrap}
+  .empty{grid-column:1/-1;text-align:center;color:var(--sub);padding:40px 0}
+  .foot{max-width:1080px;margin:0 auto;padding:0 20px 34px;color:var(--sub);font-size:12px}
+  .foot a{color:var(--brand);text-decoration:none}
+  @media (max-width:520px){.grid{grid-template-columns:1fr 1fr;padding:12px}.card{padding:12px}.card .name{font-size:14px}}
+</style>
+</head>
+<body>
+  <div class="top">
+    <div class="wrap">
+      <div class="brand"><span class="dot"></span>中文技能铺 · 扫码付</div>
+      <div class="tag">选一个技能、写清需求，支付宝扫码付款，付完立刻出成品</div>
+    </div>
+  </div>
+  <div class="bar">
+    <div class="search">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#98a2b3" stroke-width="2" style="margin-right:8px"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.2-3.2"/></svg>
+      <input id="q" placeholder="搜索技能名，如：论文润色、简历、合同、数据分析…" autocomplete="off">
+    </div>
+  </div>
+  <div class="meta" id="meta">加载中…</div>
+  <div class="grid" id="grid"></div>
+  <div class="foot">
+    虚拟数字服务，付款后即时生成；如遇未到账或结果异常，请保留支付宝交易号联系客服处理。 · <a href="/">刷新列表</a>
+  </div>
+<script>
+(function(){
+  const grid = document.getElementById('grid');
+  const meta = document.getElementById('meta');
+  const q = document.getElementById('q');
+  let all = [];
+  function render(){
+    const kw = q.value.trim().toLowerCase();
+    const list = kw ? all.filter(s => (s.name + ' ' + s.slug + ' ' + s.category).toLowerCase().includes(kw)) : all;
+    meta.textContent = kw ? ('找到 ' + list.length + ' 个相关技能') : ('共 ' + all.length + ' 个付费技能，按价格从高到低排列');
+    grid.innerHTML = '';
+    if (!list.length) { const d = document.createElement('div'); d.className = 'empty'; d.textContent = '没有找到，换个关键词试试'; grid.appendChild(d); return; }
+    for (const s of list) {
+      const a = document.createElement('a');
+      a.className = 'card'; a.href = '/pay/' + encodeURIComponent(s.slug);
+      const n = document.createElement('div'); n.className = 'name'; n.textContent = s.name;
+      const row = document.createElement('div'); row.className = 'row';
+      const p = document.createElement('div'); p.className = 'price'; p.innerHTML = '¥' + Number(s.price).toFixed(2);
+      const c = document.createElement('span'); c.className = 'chip'; c.textContent = s.category || '其他';
+      row.appendChild(p); row.appendChild(c);
+      a.appendChild(n); a.appendChild(row);
+      grid.appendChild(a);
+    }
+  }
+  fetch('/api/skills').then(r => r.json()).then(data => { all = data; render(); meta.dataset.loaded = '1'; })
+    .catch(() => { meta.textContent = '加载失败，请刷新页面重试'; });
+  q.addEventListener('input', render);
+})();
+</script>
+</body>
+</html>
